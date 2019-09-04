@@ -33,3 +33,9 @@ Kom ihåg att starta upp eller om servicen.
     +-------+------------------+------+-----+---------+----------------+
 
     insert into test (body) values ("message");
+    select * from test;
+    +----+--------+
+    | id | body   |
+    +----+--------+
+    |  1 | Hejsan |
+    +----+--------+
