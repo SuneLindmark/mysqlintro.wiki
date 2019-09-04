@@ -7,6 +7,7 @@ Kom ihåg att starta upp eller om servicen.
     grant all privileges on *.* to 'username'@'localhost' identified by 'password';
 
 ## Databases
+    create database name;
     show databases;
     +--------------------+
     | Database           |
@@ -18,7 +19,6 @@ Kom ihåg att starta upp eller om servicen.
     | name               |
     | sys                |
     +--------------------+
-    create database name;
 
     create table test (id int unsigned auto_increment, primary key (id)) engine=innodb;
     alter table test add body varchar(255) not null;
