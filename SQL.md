@@ -6,7 +6,7 @@ Kom ihåg att starta upp eller om servicen.
 ## Skapa en ny user
     grant all privileges on *.* to 'username'@'localhost' identified by 'password';
 
-## Databases
+## Databases & Tables
     create database name;
     show databases;
     +--------------------+
