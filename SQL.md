@@ -70,3 +70,15 @@ Kom ihåg att starta upp eller om servicen.
     | updated_at | timestamp        | YES  |     | NULL    |                |
     | author     | varchar(100)     | NO   |     | NULL    |                |
     +------------+------------------+------+-----+---------+----------------+
+
+    create table users (id int unsigned auto_increment, name varchar(32) not null, primary key(id)) engine=innodb;
+    alter table users add password varchar(255) not null, add email(255) not null;
+    +----------+------------------+------+-----+---------+----------------+
+    | Field    | Type             | Null | Key | Default | Extra          |
+    +----------+------------------+------+-----+---------+----------------+
+    | id       | int(10) unsigned | NO   | PRI | NULL    | auto_increment |
+    | name     | varchar(32)      | NO   |     | NULL    |                |
+    | password | varchar(255)     | NO   |     | NULL    |                |
+    | email    | varchar(255)     | NO   |     | NULL    |                |
+    +----------+------------------+------+-----+---------+----------------+
+    
