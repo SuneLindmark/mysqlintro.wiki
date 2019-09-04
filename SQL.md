@@ -39,3 +39,10 @@ Kom ihåg att starta upp eller om servicen.
     +----+--------+
     |  1 | Hejsan |
     +----+--------+
+    eller
+    select body from test;
+    +--------+
+    | body   |
+    +--------+
+    | Hejsan |
+    +--------+
