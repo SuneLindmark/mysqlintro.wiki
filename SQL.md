@@ -46,3 +46,27 @@ Kom ihåg att starta upp eller om servicen.
     +--------+
     | Hejsan |
     +--------+
+
+## Making a "Tweet"
+    create table tweet (id int unsigned auto_increment, body varchar(140) not null, primary key(id)) engine=innodb;
+
+    alter table tweet add created_at timestamp NULL, add updated_at timestamp NULL;
+    +------------+------------------+------+-----+---------+----------------+
+    | Field      | Type             | Null | Key | Default | Extra          |
+    +------------+------------------+------+-----+---------+----------------+
+    | id         | int(10) unsigned | NO   | PRI | NULL    | auto_increment |
+    | body       | varchar(140)     | NO   |     | NULL    |                |
+    | created_at | timestamp        | YES  |     | NULL    |                |
+    | updated_at | timestamp        | YES  |     | NULL    |                |
+    +------------+------------------+------+-----+---------+----------------+
+
+    alter table tweet add author varchar(100) not null;
+    +------------+------------------+------+-----+---------+----------------+
+    | Field      | Type             | Null | Key | Default | Extra          |
+    +------------+------------------+------+-----+---------+----------------+
+    | id         | int(10) unsigned | NO   | PRI | NULL    | auto_increment |
+    | body       | varchar(140)     | NO   |     | NULL    |                |
+    | created_at | timestamp        | YES  |     | NULL    |                |
+    | updated_at | timestamp        | YES  |     | NULL    |                |
+    | author     | varchar(100)     | NO   |     | NULL    |                |
+    +------------+------------------+------+-----+---------+----------------+
