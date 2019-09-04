@@ -14,9 +14,9 @@ Kom ihåg att starta upp eller om servicen.
     alter table test add body varchar(255) not null;
     describe test;
 
-+-------+------------------+------+-----+---------+----------------+
-| Field | Type             | Null | Key | Default | Extra          |
-+-------+------------------+------+-----+---------+----------------+
-| id    | int(10) unsigned | NO   | PRI | NULL    | auto_increment |
-| body  | varchar(255)     | NO   |     | NULL    |                |
-+-------+------------------+------+-----+---------+----------------+
+    +-------+------------------+------+-----+---------+----------------+
+    | Field | Type             | Null | Key | Default | Extra          |
+    +-------+------------------+------+-----+---------+----------------+
+    | id    | int(10) unsigned | NO   | PRI | NULL    | auto_increment |
+    | body  | varchar(255)     | NO   |     | NULL    |                |
+    +-------+------------------+------+-----+---------+----------------+
