@@ -8,6 +8,7 @@ Kom ihåg att starta upp eller om servicen.
 
 ## Databases & Tables
     create database name;
+
     show databases;
     +--------------------+
     | Database           |
@@ -22,8 +23,8 @@ Kom ihåg att starta upp eller om servicen.
 
     create table test (id int unsigned auto_increment, primary key (id)) engine=innodb;
     alter table test add body varchar(255) not null;
+   
     describe test;
-
     +-------+------------------+------+-----+---------+----------------+
     | Field | Type             | Null | Key | Default | Extra          |
     +-------+------------------+------+-----+---------+----------------+
