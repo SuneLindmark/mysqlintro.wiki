@@ -31,3 +31,5 @@ Kom ihåg att starta upp eller om servicen.
     | id    | int(10) unsigned | NO   | PRI | NULL    | auto_increment |
     | body  | varchar(255)     | NO   |     | NULL    |                |
     +-------+------------------+------+-----+---------+----------------+
+
+    insert into test (body) values ("message");
