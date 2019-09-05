@@ -55,7 +55,7 @@ Kom ihåg att starta upp eller om servicen.
     | body  | varchar(255)     | NO   |     | NULL    |                |
     +-------+------------------+------+-----+---------+----------------+
 
-    insert into test (body) values ("message");
+    insert into test (body) values ("Hejsan");
     select * from test;
     +----+--------+
     | id | body   |
