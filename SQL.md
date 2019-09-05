@@ -15,7 +15,7 @@ Kom ihåg att starta upp eller om servicen.
     select * from tablename
     insert into tablename
     use databasename
-    show databasename
+    show databases
     create index
     update
 
