@@ -2,17 +2,19 @@
 Kom ihåg att starta upp eller om servicen.
 
     sudo service mysql restart
+
+##
     alter table tablename
     select * from tablename
-    insert
+    insert into tablename
     describe tablename
     update
     create tablename (id int unsigned auto_increment, body varchar(x) not null, primary key(id)) engine=innodb;
     use databasename
     show databasename
+    create index
 
 ##
-    create index
     timestamp
     varchar(x)
     int(x)
