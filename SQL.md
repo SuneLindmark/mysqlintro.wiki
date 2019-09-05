@@ -2,6 +2,21 @@
 Kom ihåg att starta upp eller om servicen.
 
     sudo service mysql restart
+    alter table tablename
+    select * from tablename
+    insert
+    describe tablename
+    update
+    create tablename (id int unsigned auto_increment, body varchar(x) not null, primary key(id)) engine=innodb;
+    use databasename
+    show databasename
+
+##
+    create index
+    timestamp
+    varchar(x)
+    int(x)
+    
 
 ## Skapa en ny user
     grant all privileges on *.* to 'username'@'localhost' identified by 'password';
