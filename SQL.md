@@ -40,7 +40,7 @@ Kom ihåg att starta upp eller om servicen.
     | mysql              |
     | performance_schema |
     | phpmyadmin         |
-    | name               |
+    | **name**               |
     | sys                |
     +--------------------+
 
