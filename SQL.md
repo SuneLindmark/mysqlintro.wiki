@@ -36,12 +36,12 @@ Kom ihåg att starta upp eller om servicen.
     +--------------------+
     | Database           |
     +--------------------+
-    | information_schema |
-    | mysql              |
-    | performance_schema |
-    | phpmyadmin         |
-    | **name**               |
-    | sys                |
+    | ***                |
+    | ***                |
+    | ***                |
+    | ***                |
+    | name               |
+    | ***                |
     +--------------------+
 
     create table test (id int unsigned auto_increment, primary key (id)) engine=innodb;
