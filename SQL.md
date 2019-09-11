@@ -3,10 +3,6 @@ Kom ihåg att starta upp eller om servicen.
 
     sudo service mysql restart
 
-    
-## Skapa en ny user
-    grant all privileges on *.* to 'username'@'localhost' identified by 'password';
-
 
 ##
     create tablename (id int unsigned auto_increment, body varchar(x) not null, primary key(id)) engine=innodb;
@@ -18,6 +14,11 @@ Kom ihåg att starta upp eller om servicen.
     show databases
     create index
     update
+
+    
+## Skapa en ny user
+    grant all privileges on *.* to 'username'@'localhost' identified by 'password';
+
 
 ##
     timestamp
